@@ -1,4 +1,4 @@
-<h2 align="left">Hi 👋! My name is Rameen Ejaz and I'm a paasionate Frontent Develeper from Pakistan....</h2>
+<h2 align="left">Hi 👋! My name is Rameen Ejaz and I'm a paasionate Frontent Developer from Pakistan....</h2>
 
 ###
 
